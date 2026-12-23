@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@theme {
+  --font-sans: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --font-serif: "Young Serif", Georgia, serif;
+  --color-ink: #27324d;
+  --color-mist: #eef2fb;
+  --color-lilac: #efeafa;
+  --color-sky: #dcefFa;
+  --color-cardigan: #6f5bb0;
+  --color-amber: #b86b12;
+  --color-sage: #27795f;
+}
+body { min-height: 100vh; color: var(--color-ink); background: linear-gradient(160deg, #fdfcff, #eef5fc 55%, #f4effc) fixed; }
